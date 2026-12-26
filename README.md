@@ -54,7 +54,7 @@ A web-based procurement platform that connects clients and suppliers, facilitati
 
 **Repository:** [GitHub Repository](https://github.com/alpha-hack7/Bliss-and-Brand)
 
-**Live Demo:** [Visit Website](https://www.bliss-and-brand.vercel.app)
+**Live Demo:** [Visit Website](https://bliss-and-brand.vercel.app/home)
 
 ### 🎬 Fisher CMS
 A web-based content management system designed for managing and publishing automotive videos and product-related content through an administrative dashboard.
