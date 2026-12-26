@@ -85,7 +85,7 @@ A responsive travel website landing page designed to showcase travel destination
 
 **Repository:** [GitHub Repository](https://github.com/alpha-hack7/Alpha-Travels)
 
-**Live Demo:** [View Website](ADD_LIVE_URL)
+**Live Demo:** [View Website](https://alphatravels2.vercel.app/)
 
 
 ## 📚 Currently Learning
