@@ -5,7 +5,7 @@
 I'm a frontend developer focused on building responsive, user-friendly web applications. I enjoy translating ideas and application requirements into functional interfaces, integrating REST APIs, and working with modern frontend technologies.
 
 I also have hands-on experience with backend development using Python, Django and PostgreSQL.
----
+
 
 ## 🔭 What I'm Working On
 
@@ -14,7 +14,7 @@ I also have hands-on experience with backend development using Python, Django an
 - ☁️ Exploring **Microsoft Azure and cloud computing**, with a focus on deploying, hosting, and managing full-stack web applications.
 - 🛠️ Improving application reliability, code quality, and deployment workflows through hands-on development.
 
----
+
 ## 🛠️ Tech Stack
 
 **Frontend Development**
@@ -37,8 +37,9 @@ I also have hands-on experience with backend development using Python, Django an
 - Figma
 - Microsoft Azure
 - Vercel, Render
----
+
 ## 🚀 Featured Projects
+
 ### 🛒 Bliss & Brand
 A web-based procurement platform that connects clients and suppliers, facilitating procurement workflows from Request for Quotation (RFQ) submission to quotation approval, order creation, and invoice generation.
 
@@ -86,26 +87,28 @@ A responsive travel website landing page designed to showcase travel destination
 
 **Live Demo:** [View Website](ADD_LIVE_URL)
 
----
+
 ## 📚 Currently Learning
+
 
 - ☁️ **Microsoft Azure:** Cloud infrastructure, application hosting, deployment, and management.
 - ⚛️ **Advanced React & TypeScript:** Component architecture, state management, type safety, and application performance.
 - 🐍 **Django & Django REST Framework:** Backend architecture, API development, authentication, and database management.
 - 🐳 **DevOps Fundamentals:** Docker, Linux, CI/CD pipelines, and application deployment workflows.
 
----
+
 
 ## 🤝 Let's Connect
+
 
 - 💼 LinkedIn: [Your LinkedIn Profile](https://www.linkedin.com/in/alpha-andambi/)
 - 🌐 Portfolio: [My Portfolio](https://alpha-hack7.vercel.app/)
 - 📧 Email: alpha.andambi@gmail.com
 - 🐙 GitHub: [@alpha-hack7](https://github.com/alpha-hack7)
----
 
 ## ⚡ Fun Fact
+
 I value **honesty above all**, even when it hurts – in coding and in life. 💡
 
----
+
 
