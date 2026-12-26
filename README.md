@@ -101,7 +101,7 @@ A responsive travel website landing page designed to showcase travel destination
 ## 🤝 Let's Connect
 
 
-- 💼 LinkedIn: [Your LinkedIn Profile](https://www.linkedin.com/in/alpha-andambi/)
+- 💼 LinkedIn: [My LinkedIn Profile](https://www.linkedin.com/in/alpha-andambi/)
 - 🌐 Portfolio: [My Portfolio](https://alpha-hack7.vercel.app/)
 - 📧 Email: alpha.andambi@gmail.com
 - 🐙 GitHub: [@alpha-hack7](https://github.com/alpha-hack7)
