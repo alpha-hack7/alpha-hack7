@@ -1,45 +1,107 @@
-# Hi there 👋, I'm Alpha
+# Hi, I'm Alpha Andambi 👋
 
-I'm an **IT enthusiast** passionate about **software development, web & mobile apps, and cybersecurity**.  
-I love building projects that solve real-world problems and continuously improving my skills.  
+**Frontend Developer | React & TypeScript**
 
+I'm a frontend developer focused on building responsive, user-friendly web applications. I enjoy translating ideas and application requirements into functional interfaces, integrating REST APIs, and working with modern frontend technologies.
+
+I also have hands-on experience with backend development using Python, Django and PostgreSQL.
 ---
 
 ## 🔭 What I'm Working On
-- 🚀 Developing **FutureWork**, a dynamic platform for jobs and internships  
-- 🖥️ Learning advanced **Django** and **React** for full-stack development  
-- 📱 Exploring **mobile development** with Python/C and SQL databases  
+
+- 🚀 Building and maintaining **Bliss & Brand**, a web-based procurement platform connecting clients and suppliers through streamlined procurement workflows.
+- 💻 Strengthening my skills in **React, TypeScript, Django, and REST API integration** through practical application development.
+- ☁️ Exploring **Microsoft Azure and cloud computing**, with a focus on deploying, hosting, and managing full-stack web applications.
+- 🛠️ Improving application reliability, code quality, and deployment workflows through hands-on development.
+
+---
+## 🛠️ Tech Stack
+
+**Frontend Development**
+- HTML5, CSS3, JavaScript (ES6+)
+- React, TypeScript
+- Tailwind CSS
+- React Router
+- TanStack Query
+
+**Backend Development**
+- Python
+- Django, Django REST Framework
+- PostgreSQL
+- REST APIs
+
+**Tools & Platforms**
+- Git & GitHub
+- Vite
+- Postman
+- Figma
+- Microsoft Azure
+- Vercel, Render
+---
+## 🚀 Featured Projects
+### 🛒 Bliss & Brand
+A web-based procurement platform that connects clients and suppliers, facilitating procurement workflows from Request for Quotation (RFQ) submission to quotation approval, order creation, and invoice generation.
+
+**Key Features:**
+- User registration, authentication, and role-based access.
+- RFQ creation and supplier quotation submissions.
+- Quotation review, approval, and rejection workflows.
+- Order management and invoice generation.
+- Client-supplier messaging and file sharing.
+
+**Tech Stack:** React, TypeScript, Django REST Framework, PostgreSQL.
+
+**Repository:** [GitHub Repository](https://github.com/alpha-hack7/Bliss-and-Brand)
+
+**Live Demo:** [Visit Website](https://www.bliss-and-brand.vercel.app)
+
+### 🎬 Fisher CMS
+A web-based content management system designed for managing and publishing automotive videos and product-related content through an administrative dashboard.
+
+**Key Features:**
+- Admin authentication and dashboard access.
+- Video uploads and content management.
+- Draft and published content workflows.
+- Public-facing video and advertisement pages.
+- Cloud-based media storage and delivery.
+
+**Tech Stack:** React, Django, PostgreSQL, Cloudinary.
+
+**Repository:** [GitHub Repository](https://github.com/alpha-hack7/Fisher-CMS)
+
+**Live Demo:** [Visit Website](https://www.andambifisher.site)
+### ✈️ Alpha Travels
+A responsive travel website landing page designed to showcase travel destinations and provide visitors with an engaging browsing experience.
+
+**Key Features:**
+- Responsive user interface.
+- Structured landing page layout.
+- Reusable React components.
+- Responsive navigation and page sections.
+- Modern styling and visual presentation.
+
+**Tech Stack:** React, TypeScript, CSS.
+
+**Repository:** [GitHub Repository](https://github.com/alpha-hack7/Alpha-Travels)
+
+**Live Demo:** [View Website](ADD_LIVE_URL)
+
+---
+## 📚 Currently Learning
+
+- ☁️ **Microsoft Azure:** Cloud infrastructure, application hosting, deployment, and management.
+- ⚛️ **Advanced React & TypeScript:** Component architecture, state management, type safety, and application performance.
+- 🐍 **Django & Django REST Framework:** Backend architecture, API development, authentication, and database management.
+- 🐳 **DevOps Fundamentals:** Docker, Linux, CI/CD pipelines, and application deployment workflows.
 
 ---
 
-## 🌱 Currently Learning
-- Advanced **backend development**  
-- **Real-time messaging systems**  
-- Financial literacy tools integrated with apps  
+## 🤝 Let's Connect
 
----
-
-## 💻 Tech Stack
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
----
-
-## 📂 Projects & Portfolio
-- [FutureWork](https://github.com/alpha-hack7/FutureWork) – Job & internship platform built from scratch  
-- [Portfolio](https://github.com/alpha-hack7/portfolio) – My personal front-end projects  
-- More projects coming soon!  
-
----
-
-## 📫 Connect with Me
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:alphaindeje@gmail.com)
-
+- 💼 LinkedIn: [Your LinkedIn Profile](https://www.linkedin.com/in/alpha-andambi/)
+- 🌐 Portfolio: [My Portfolio](https://alpha-hack7.vercel.app/)
+- 📧 Email: alpha.andambi@gmail.com
+- 🐙 GitHub: [@alpha-hack7](https://github.com/alpha-hack7)
 ---
 
 ## ⚡ Fun Fact
