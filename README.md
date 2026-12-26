@@ -18,25 +18,38 @@ I also have hands-on experience with backend development using Python, Django an
 ## 🛠️ Tech Stack
 
 **Frontend Development**
-- HTML5, CSS3, JavaScript (ES6+)
-- React, TypeScript
-- Tailwind CSS
-- React Router
-- TanStack Query
+
+![HTML](https://img.shields.io/badge/html5-orange?style=for-the-badge&logo=html&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-aqua?style=for-the-badge&logo=CSS3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-yellow?style=for-the-badge&logoColor=black)
+![React](https://img.shields.io/badge/React-2032A0?style=for-the-badge&logo=react&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+
+![Tailwind CSS](https://img.shields.io/badge/tailwind%20CSS-black?style=for-the-badge&logo=tailwindcss&logoColor=blue)
+![React Router](https://img.shields.io/badge/React%20Router-black?style=for-the-badge&logo=react%20router&logoColor=white)
+![TanStack Query](https://img.shields.io/badge/tanstack%20query-purple?style=for-the-badge&logo=tanstack%20query&logoColor=white)
 
 **Backend Development**
-- Python
-- Django, Django REST Framework
-- PostgreSQL
-- REST APIs
+
+![Python](https://img.shields.io/badge/Python-275EF5?style=for-the-badge&logo=python&logoColor=yellow)
+![Django](https://img.shields.io/badge/Django-darkgreen?style=for-the-badge&logo=django&logoColor=white)
+![Django REST Framework](https://img.shields.io/badge/Django%20REST%20Framework-008000?style=for-the-badge&logo=djangorestframework&logoColor=white)
+
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-blue?style=for-the-badge&logo=postgresql&logoColor=black)
+![REST APIs](https://img.shields.io/badge/REST%20APIs-27F573?style=for-the-badge&logo=rest%20apis&logoColor=blue)
 
 **Tools & Platforms**
-- Git & GitHub
-- Vite
-- Postman
-- Figma
-- Microsoft Azure
-- Vercel, Render
+
+![Git](https://img.shields.io/badge/Git-orange?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-black?style=for-the-badge&logo=github&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-9127F5?style=for-the-badge&logo=vite&logoColor=yellow)
+![Postman](https://img.shields.io/badge/Postman-orange?style=for-the-badge&logo=postman&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-red?style=for-the-badge&logo=figma&logoColor=white)
+![Microsoft Azure](https://img.shields.io/badge/Microsoft%20Azure-white?style=for-the-badge&logo=microsoft%20azure&logoColor=lightblue)
+![Render](https://img.shields.io/badge/Render-black?style=for-the-badge&logo=render&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-black?style=for-the-badge&logo=vercel&logoColor=white)
+
 
 ## 🚀 Featured Projects
 
